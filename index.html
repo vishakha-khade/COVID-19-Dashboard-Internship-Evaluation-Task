@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Covid-19</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div id="overview" class="container">
+        <header>
+        <h1>Covid-19</h1>
+        <h2>Global Data Dashboard</h2>
+
+        </header>
+    <div class="navigation">
+    <a href="#overview" class="overview">Overview</a>
+    <a href="#countries" class="country">Countries</a>
+    <a href="#statistics" class="statics">Statistics</a>
+    <a href="#about" class="about">About</a>
+    </div>
+        <div class="cards">
+            <div class="total">
+                Total Cases
+                <p>+8.4% from yesterday</p>
+            </div>
+        <div class="active">
+            Active Cases
+            <p>+6.4% from yesterday</p>
+        </div>
+
+        <div class="recovered">
+            Recovered
+            <p>+2.4% from yesterday</p>
+        </div>
+
+        <div class="death">
+            Death
+            <p>+4.4% from yesterday</p>
+        </div>
+
+        </div>
+        <div class="graph">
+    <h3>Affected Countries</h3>
+
+    <div class="chart">
+
+        <div class="bar">
+            <div class="bar-value">92%</div>
+            <div class="bar-fill usa-bar" data-rate="92% | 68.4M Cases"></div>
+            <span>USA</span>
+        </div>
+
+        <div class="bar">
+            <div class="bar-value">84%</div>
+            <div class="bar-fill india-bar" data-rate="84% | 45.2M Cases"></div>
+            <span>India</span>
+        </div>
+
+        <div class="bar">
+            <div class="bar-value">76%</div>
+            <div class="bar-fill brazil-bar" data-rate="76% | 39.1M Cases"></div>
+            <span>Brazil</span>
+        </div>
+
+        <div class="bar">
+            <div class="bar-value">69%</div>
+            <div class="bar-fill germany-bar" data-rate="69% | 38.7M Cases"></div>
+            <span>Germany</span>
+        </div>
+
+        <div class="bar">
+            <div class="bar-value">64%</div>
+            <div class="bar-fill france-bar" data-rate="64% | 31.4M Cases"></div>
+            <span>France</span>
+        </div>
+
+        <div class="bar">
+            <div class="bar-value">58%</div>
+            <div class="bar-fill italy-bar" data-rate="58% | 27.8M Cases"></div>
+            <span>Italy</span>
+        </div>
+
+        <div class="bar">
+            <div class="bar-value">52%</div>
+            <div class="bar-fill uk-bar" data-rate="52% | 25.6M Cases"></div>
+            <span>UK</span>
+        </div>
+
+        <div class="bar">
+            <div class="bar-value">47%</div>
+            <div class="bar-fill china-bar" data-rate="47% | 22.3M Cases"></div>
+            <span>China</span>
+        </div>
+
+        <div class="bar">
+            <div class="bar-value">41%</div>
+            <div class="bar-fill spain-bar" data-rate="41% | 19.7M Cases"></div>
+            <span>Spain</span>
+        </div>
+
+    </div>
+</div>
+<div class="donut-chart">
+    <h3>Global Case Distribution</h3>
+    <canvas id="donutChart"></canvas>
+</div>
+        <section id="countries" class="countries-section">
+
+    <h2>Country Statistics</h2>
+
+    <input
+        type="search"
+        class="search"
+        placeholder="Search country..."
+    >
+
+    <div class="countries-table">
+
+        <div class="table-row table-heading">
+            <span>Country</span>
+            <span>Cases</span>
+            <span>Recovered</span>
+            <span>Deaths</span>
+        </div>
+
+        <div class="table-row">
+            <span>USA</span>
+            <span>68.4M</span>
+            <span>65.2M</span>
+            <span>1.2M</span>
+        </div>
+
+        <div class="table-row">
+            <span>India</span>
+            <span>45.2M</span>
+            <span>44.6M</span>
+            <span>530K</span>
+        </div>
+
+        <div class="table-row">
+            <span>Brazil</span>
+            <span>39.1M</span>
+            <span>37.8M</span>
+            <span>710K</span>
+        </div>
+         <div class="table-row">
+            <span>China</span>
+            <span>39.1M</span>
+            <span>37.8M</span>
+            <span>710K</span>
+        </div>
+         <div class="table-row">
+            <span>Korea</span>
+            <span>49.1M</span>
+            <span>57.8M</span>
+            <span>710K</span>
+        </div>
+         <div class="table-row">
+            <span>Israel</span>
+            <span>69.1M</span>
+            <span>67.8M</span>
+            <span>710K</span>
+        </div>
+         <div class="table-row">
+            <span>Brazil</span>
+            <span>49.1M</span>
+            <span>57.8M</span>
+            <span>710K</span>
+        </div>
+         <div class="table-row">
+            <span>Iran</span>
+            <span>69.1M</span>
+            <span>37.8M</span>
+            <span>710K</span>
+        </div>
+
+    </div>
+
+</section>
+<section id="statistics" class="statistics-section">
+
+    <h2>Statistics</h2>
+
+    <div class="statistics-content">
+
+        <div class="stat-box">
+            <h3>Daily Cases</h3>
+            <strong>+24,582</strong>
+            <p>New cases today</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>Recovery Rate</h3>
+            <strong>96.4%</strong>
+            <p>Global recovery rate</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>Fatality Rate</h3>
+            <strong>1.2%</strong>
+            <p>Global fatality rate</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="about" class="about-section">
+
+    <h2>About This Dashboard</h2>
+
+    <p>
+        This dashboard provides a visual overview of COVID-19
+        statistics, affected countries and global trends.
+    </p>
+
+    <p>
+        The interface is designed to make worldwide health
+        statistics easier to understand through cards,
+        charts and country-based data.
+    </p>
+
+</section>
+
+        <footer>© Copyright 2020 - all rights reserved</footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
